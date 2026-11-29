@@ -1,5 +1,3 @@
-# Hello
-
 Estudante de segurança da informação em transição para a área de Blue Team e SOC.
 
 Objetivo: atuar como Analista de SOC e evoluir para DFIR, forense digital e resposta a incidentes.
