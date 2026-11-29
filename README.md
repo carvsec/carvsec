@@ -15,15 +15,9 @@ Estou construindo minha base em segurança defensiva com prática hands-on: aná
 - **Cloud:** AWS, com labs práticos e estudando para a certificação Cloud Practitioner
 - **Em construção:** SOC Analyst Job Role Path na Hack The Box Academy, e um home lab de detecção com Sysmon, SIEM e simulação de ataques mapeados no MITRE ATT&CK
 
-## Portfólio
-
-- [Writeups de estudo e laboratórios](#)
-- [Lab AWS, servidor web Apache em EC2](#)
-- [Lab AWS, criando e interagindo com RDS](#)
-
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/pedroalvesc/
 - pedroalvesscarvalho@gmail.com
 
-*Foco atual: resolver os Sherlocks de DFIR e iniciar o SOC Analyst Job Role Path na Hack The Box.*
+
