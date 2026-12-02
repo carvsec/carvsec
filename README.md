@@ -1,10 +1,10 @@
-Estudante de segurança da informação em transição para a área de Blue Team e SOC.
+Estudante de segurança da informação/Blue Team e SOC.
 
-Objetivo: atuar como Analista de SOC e evoluir para DFIR, forense digital e resposta a incidentes.
+Objetivo: atuar como Analista de SOC > DFIR, forense digital e resposta a incidentes.
 
 Local: Santos e São Paulo 
 
-Estou construindo minha base em segurança defensiva com prática hands-on: análise de tráfego, SIEM, detecção com IDS, triagem de alertas e um home lab de detecção próprio. Documento tudo em writeups.
+Prática em segurança defensiva com prática hands-on: análise de tráfego, SIEM, detecção com IDS, triagem de alertas.
 
 ## No que estou mexendo
 
@@ -12,7 +12,7 @@ Estou construindo minha base em segurança defensiva com prática hands-on: aná
 - **Certificação Junior Cybersecurity Associate (CJCA):** concluída na Hack The Box Academy
 - **DFIR:** resolvendo os Sherlocks de forense digital e resposta a incidentes da Hack The Box
 - **Detecção:** Snort para IDS, Splunk, Elastic, análise com Wireshark e tcpdump
-- **Cloud:** AWS, com labs práticos e estudando para a certificação Cloud Practitioner
+- **Cloud:** AWS, com labs práticos certificação Cloud Practitioner concluida
 - **Em construção:** SOC Analyst Job Role Path na Hack The Box Academy, e um home lab de detecção com Sysmon, SIEM e simulação de ataques mapeados no MITRE ATT&CK
 
 ## Contato
