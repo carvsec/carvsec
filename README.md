@@ -1,23 +1,41 @@
-Estudante de segurança da informação/Blue Team e SOC.
+# Pedro Alves Silva De Carvalho
 
-Objetivo: atuar como Analista de SOC > DFIR, forense digital e resposta a incidentes.
+**SOC / Blue Team | Estudante de Segurança da Informação**
 
-Local: Santos e São Paulo 
+Santos, SP, Brasil — em busca de oportunidade de estágio ou posição júnior em SOC / Blue Team.
 
-Prática em segurança defensiva com prática hands-on: análise de tráfego, SIEM, detecção com IDS, triagem de alertas.
+## Foco
 
-## No que estou mexendo
+- Triagem de alertas e análise de logs
+- Investigação inicial de incidentes
+- Documentação e escalonamento de casos
+- Segurança defensiva com prática hands-on em laboratórios
 
-- **Defensivo e SOC:** Cyber Security 101 e SOC Level 1 concluídos no TryHackMe, além de LetsDefend
-- **Certificação Junior Cybersecurity Associate (CJCA):** concluída na Hack The Box Academy
-- **DFIR:** resolvendo os Sherlocks de forense digital e resposta a incidentes da Hack The Box
-- **Detecção:** Snort para IDS, Splunk, Elastic, análise com Wireshark e tcpdump
-- **Cloud:** AWS, com labs práticos certificação Cloud Practitioner concluida
-- **Em construção:** SOC Analyst Job Role Path na Hack The Box Academy, e um home lab de detecção com Sysmon, SIEM e simulação de ataques mapeados no MITRE ATT&CK
+## Ferramentas e tecnologias
+
+- **SIEM e análise:** Splunk, Kibana (Elastic)
+- **Endpoint e logs:** Sysmon, Windows Event Logs, Microsoft Defender, CrowdStrike
+- **Rede e detecção:** Wireshark, Snort, tcpdump
+- **Framework:** MITRE ATT&CK
+- **Sistemas e cloud:** Linux, Windows, Bash, AWS
+
+## Formação e estudos
+
+- Graduação em Segurança da Informação — UNINTER (2026–2029, em andamento)
+- Hack The Box Academy — SOC Analyst Job Role Path (em andamento)
+- Hack The Box Academy — Certified Junior Cybersecurity Associate (CJCA), concluída
+- TryHackMe — SOC Level 1 (SOC N1), concluído; Cyber Security 101, concluído
+- Google Cybersecurity Certificate
+- AWS Certified Cloud Practitioner, concluída
+- Prática contínua em LetsDefend e nos Sherlocks de DFIR da Hack The Box
+
+## Disponibilidade
+
+- Remoto para todo o Brasil
+- Híbrido ou presencial em Santos ou na capital de São Paulo
+- Turnos noturnos e escala 12x36: disponibilidade
 
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/pedroalvesc/
-- pedroalvesscarvalho@gmail.com
-
-
+- E-mail: pedroalvesscarvalho@gmail.com
