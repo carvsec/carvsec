@@ -1,17 +1,5 @@
 <p align="center">
-  <img src="banner-novo.png" alt="Pedro Carvalho, SOC Analyst Blue Team" width="100%">
-</p>
-
-<br>
-
-<h1 align="center">Pedro Carvalho</h1>
-
-<p align="center">
-  $\color{#78add8}{\textbf{SOC Analyst · Blue Team · Santos SP}}$
-</p>
-
-<p align="center">
-  Splunk · Kibana · Sysmon · EDR · MITRE ATT&amp;CK · AWS
+  <img src="banner.png" alt="Pedro Carvalho, SOC Analyst Blue Team" width="100%">
 </p>
 
 <br>
