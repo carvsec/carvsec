@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Pedro Carvalho, Analista SOC Júnior Blue Team">
+<rect width="1200" height="300" fill="#050505"/>
+<rect x="0" y="292" width="1200" height="8" fill="#00aaff"/>
+<circle cx="1050" cy="90" r="150" fill="#00aaff" fill-opacity="0.08"/>
+<circle cx="1050" cy="90" r="90" fill="#00aaff" fill-opacity="0.08"/>
+<text x="72" y="128" font-family="Inter, Arial, sans-serif" font-size="60" font-weight="800" fill="#e8e8e8">Pedro Carvalho</text>
+<text x="72" y="180" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#00aaff">Analista SOC Júnior · Blue Team · Santos SP</text>
+<text x="72" y="228" font-family="Inter, Arial, sans-serif" font-size="22" fill="#9a9a9a">Splunk · Kibana · Sysmon · EDR · MITRE ATT&amp;CK · AWS</text>
+</svg>

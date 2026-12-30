@@ -1,41 +1,53 @@
-# Pedro Alves Silva De Carvalho
+<p align="center">
+  <img src="banner.svg" alt="Pedro Carvalho, Analista SOC Júnior Blue Team" width="100%">
+</p>
 
-**SOC / Blue Team | Estudante de Segurança da Informação**
+<h1 align="center">Pedro Carvalho</h1>
+<p align="center"><strong>Analista SOC Júnior · Blue Team · Santos SP</strong></p>
+<p align="center">Splunk · Kibana · Sysmon · EDR · MITRE ATT&CK · AWS</p>
 
-Santos, SP, Brasil — em busca de oportunidade de estágio ou posição júnior em SOC / Blue Team.
+Estudo Segurança da Informação e investigo alertas em laboratório com Splunk, Kibana, Sysmon, Windows Event Logs e EDR. Concluo laboratórios Sherlocks do Hack The Box, sigo no path SOC Analyst e documento cada caso com alerta, evidência, técnica MITRE ATT&CK e decisão.
 
-## Foco
+## Casos
 
-- Triagem de alertas e análise de logs
-- Investigação inicial de incidentes
-- Documentação e escalonamento de casos
-- Segurança defensiva com prática hands-on em laboratórios
+**GuardDuty na AWS**
+Findings do Amazon GuardDuty triados com CloudTrail e VPC Flow Logs. Severidade, recurso afetado, origem e contenção sugerida registrados caso a caso.
 
-## Ferramentas e tecnologias
+**Sherlocks do Hack The Box**
+Cenários de investigação com Splunk, Kibana, Sysmon, Windows Event Logs, PCAP e EDR. Timeline, artefatos e indicadores até a conclusão documentada.
 
-- **SIEM e análise:** Splunk, Kibana (Elastic)
-- **Endpoint e logs:** Sysmon, Windows Event Logs, Microsoft Defender, CrowdStrike
-- **Rede e detecção:** Wireshark, Snort, tcpdump
-- **Framework:** MITRE ATT&CK
-- **Sistemas e cloud:** Linux, Windows, Bash, AWS
+**Projeto Kadmus na AWS**
+Arquitetura elástica e segura com WAF, GuardDuty, CloudWatch, ALB e RDS MySQL Multi-AZ. Minha parte foi evolução, visão de futuro e conclusão.
 
-## Formação e estudos
+## Ferramentas
 
-- Graduação em Segurança da Informação — UNINTER (2026–2029, em andamento)
-- Hack The Box Academy — SOC Analyst Job Role Path (em andamento)
-- Hack The Box Academy — Certified Junior Cybersecurity Associate (CJCA), concluída
-- TryHackMe — SOC Level 1 (SOC N1), concluído; Cyber Security 101, concluído
+**SIEM e correlação**
+Splunk e Kibana para busca, filtro e correlação de logs.
+
+**Endpoint**
+Sysmon, Windows Event Logs, EDR, Microsoft Defender e CrowdStrike para triagem de processo, logon e comportamento de host.
+
+**Rede e forense**
+Wireshark, CyberChef, MFTECmd, ShellBags Explorer e Timeline Explorer para PCAP, artefatos e timeline.
+
+**Detecção e nuvem**
+MITRE ATT&CK, AWS, Linux, Windows e Bash.
+
+## Formação e certificações
+
+- Segurança da Informação em andamento
+- AWS Certified Cloud Practitioner
 - Google Cybersecurity Certificate
-- AWS Certified Cloud Practitioner, concluída
-- Prática contínua em LetsDefend e nos Sherlocks de DFIR da Hack The Box
+- TryHackMe SOC Level 1
+- Badge Junior Cybersecurity Analyst do Hack The Box
+- Cisco Introduction to Cybersecurity
+- Escola da Nuvem AWS re Start
+- Inglês intermediário
 
-## Disponibilidade
+## Disponibilidade e contato
 
-- Remoto para todo o Brasil
-- Híbrido ou presencial em Santos ou na capital de São Paulo
-- Turnos noturnos e escala 12x36: disponibilidade
-
-## Contato
+Remoto em todo o Brasil, híbrido e presencial em Santos e São Paulo capital. Disponibilidade total, inclusive turno noturno e escala 12x36.
 
 - LinkedIn: https://www.linkedin.com/in/pedroalvesc/
 - E-mail: pedroalvesscarvalho@gmail.com
+- Local: Santos, São Paulo, Brasil
