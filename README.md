@@ -46,7 +46,7 @@ MITRE ATT&CK, AWS, Linux, Windows e Bash.
 
 ## Disponibilidade e contato
 
-Remoto em todo o Brasil, híbrido e presencial em Santos e São Paulo capital. Disponibilidade total, inclusive turno noturno e escala 12x36.
+Remoto e presencial em São Paulo.
 
 - LinkedIn: https://www.linkedin.com/in/pedroalvesc/
 - E-mail: pedroalvesscarvalho@gmail.com
