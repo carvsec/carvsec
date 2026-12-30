@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg?v=2" alt="Pedro Carvalho, Analista SOC Júnior Blue Team" width="100%">
+<img src="https://raw.githubusercontent.com/carvsec/carvsec/main/banner.svg?v=3" alt="Pedro Carvalho, Analista SOC Júnior Blue Team" width="100%">
 </p>
 
 <br>
