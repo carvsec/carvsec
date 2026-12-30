@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Pedro Carvalho, SOC Analyst Blue Team" width="100%">
+  <img src="banner-gato.png" alt="Pedro Carvalho, SOC Analyst Blue Team" width="100%">
 </p>
 
 <br>
