@@ -7,7 +7,7 @@
 <h1 align="center">Pedro Carvalho</h1>
 
 <p align="center">
-  <strong>Analista SOC Júnior · Blue Team · Santos SP</strong>
+  $\color{#3d7ab5}{\textbf{Analista SOC Júnior · Blue Team · Santos SP}}$
 </p>
 
 <p align="center">
@@ -29,23 +29,23 @@
 
 <br>
 
-## Casos
+## $\color{#3d7ab5}{\text{Casos}}$
 
 <br>
 
-### GuardDuty na AWS
+### $\color{#3d7ab5}{\text{GuardDuty na AWS}}$
 
 Findings do Amazon GuardDuty triados com CloudTrail e VPC Flow Logs. Severidade, recurso afetado, origem e contenção sugerida registrados caso a caso.
 
 <br>
 
-### Sherlocks do Hack The Box
+### $\color{#3d7ab5}{\text{Sherlocks do Hack The Box}}$
 
 Cenários de investigação com Splunk, Kibana, Sysmon, Windows Event Logs, PCAP e EDR. Timeline, artefatos e indicadores até a conclusão documentada.
 
 <br>
 
-### Projeto Kadmus na AWS
+### $\color{#3d7ab5}{\text{Projeto Kadmus na AWS}}$
 
 Arquitetura elástica e segura com WAF, GuardDuty, CloudWatch, ALB e RDS MySQL Multi-AZ. Minha parte foi evolução, visão de futuro e conclusão.
 
@@ -56,23 +56,23 @@ Arquitetura elástica e segura com WAF, GuardDuty, CloudWatch, ALB e RDS MySQL M
 
 <br>
 
-## Ferramentas
+## $\color{#3d7ab5}{\text{Ferramentas}}$
 
 <br>
 
-**SIEM e correlação:** Splunk e Kibana para busca, filtro e correlação de logs.
+$\color{#3d7ab5}{\textbf{SIEM e correlação:}}$ Splunk e Kibana para busca, filtro e correlação de logs.
 
 <br>
 
-**Endpoint:** Sysmon, Windows Event Logs, EDR, Microsoft Defender e CrowdStrike para triagem de processo, logon e comportamento de host.
+$\color{#3d7ab5}{\textbf{Endpoint:}}$ Sysmon, Windows Event Logs, EDR, Microsoft Defender e CrowdStrike para triagem de processo, logon e comportamento de host.
 
 <br>
 
-**Rede e forense:** Wireshark, CyberChef, MFTECmd, ShellBags Explorer e Timeline Explorer para PCAP, artefatos e timeline.
+$\color{#3d7ab5}{\textbf{Rede e forense:}}$ Wireshark, CyberChef, MFTECmd, ShellBags Explorer e Timeline Explorer para PCAP, artefatos e timeline.
 
 <br>
 
-**Detecção e nuvem:** MITRE ATT&amp;CK, AWS, Linux, Windows e Bash.
+$\color{#3d7ab5}{\textbf{Detecção e nuvem:}}$ MITRE ATT&amp;CK, AWS, Linux, Windows e Bash.
 
 <br>
 <br>
@@ -81,7 +81,7 @@ Arquitetura elástica e segura com WAF, GuardDuty, CloudWatch, ALB e RDS MySQL M
 
 <br>
 
-## Formação e certificações
+## $\color{#3d7ab5}{\text{Formação e certificações}}$
 
 <br>
 
@@ -126,7 +126,7 @@ Inglês intermediário
 
 <br>
 
-Remoto e presencial em São Paulo.
+$\color{#3d7ab5}{\textbf{Remoto e presencial em São Paulo.}}$
 
 <br>
 

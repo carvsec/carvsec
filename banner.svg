@@ -1,8 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Pedro Carvalho, Analista SOC Júnior Blue Team">
-<rect width="1200" height="340" fill="#050505"/>
-<rect x="72" y="64" width="64" height="4" fill="#00aaff"/>
-<text x="72" y="152" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-1" fill="#f2f2f2">Pedro Carvalho</text>
-<text x="74" y="202" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="3" fill="#00aaff">ANALISTA SOC JÚNIOR · BLUE TEAM</text>
-<text x="74" y="252" font-family="Inter, Arial, sans-serif" font-size="21" letter-spacing="1" fill="#9a9a9a">Splunk · Kibana · Sysmon · EDR · MITRE ATT&amp;CK · AWS</text>
-<rect x="0" y="336" width="1200" height="4" fill="#00aaff"/>
+<defs>
+<linearGradient id="night" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#000617"/>
+<stop offset="0.58" stop-color="#06122d"/>
+<stop offset="1" stop-color="#093578"/>
+</linearGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#093578"/>
+<stop offset="0.55" stop-color="#84b8dd"/>
+<stop offset="0.88" stop-color="#eaf6ee"/>
+<stop offset="1" stop-color="#f7e65c"/>
+</linearGradient>
+<clipPath id="frame"><rect width="1200" height="340"/></clipPath>
+</defs>
+<rect width="1200" height="340" fill="url(#night)"/>
+<g clip-path="url(#frame)" fill="none" stroke-linecap="round">
+<path d="M760 340 C820 210 900 90 1030 20" stroke="#093578" stroke-width="90"/>
+<path d="M830 350 C880 230 950 120 1075 45" stroke="#84b8dd" stroke-width="54"/>
+<path d="M905 355 C945 250 1005 155 1115 90" stroke="#eaf6ee" stroke-width="34"/>
+<path d="M985 350 C1015 265 1060 195 1145 145" stroke="#6d96ba" stroke-width="42"/>
+<path d="M1060 345 C1080 280 1110 230 1170 195" stroke="#eaf6ee" stroke-width="26"/>
+<path d="M700 -30 C800 30 880 35 980 5" stroke="#84b8dd" stroke-width="38"/>
+<path d="M760 -20 C845 25 920 28 1005 0" stroke="#eaf6ee" stroke-width="20"/>
+<path d="M640 355 C700 300 760 285 840 300" stroke="#203d6d" stroke-width="46"/>
+<path d="M690 350 C740 312 790 302 850 312" stroke="#84b8dd" stroke-width="22"/>
+</g>
+<g fill="#f7e65c">
+<path d="M1018 52l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/>
+<path d="M1128 128l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>
+<path d="M905 92l3.5 9 9 3.5-9 3.5-3.5 9-3.5-9-9-3.5 9-3.5z"/>
+<circle cx="965" cy="150" r="4"/>
+<circle cx="1085" cy="215" r="3.5"/>
+</g>
+<g fill="#eaf6ee">
+<circle cx="940" cy="205" r="3"/>
+<circle cx="1160" cy="70" r="3"/>
+<circle cx="875" cy="150" r="2.5"/>
+<circle cx="720" cy="70" r="2.5" fill-opacity="0.7"/>
+<circle cx="640" cy="285" r="2" fill-opacity="0.55"/>
+</g>
+<rect x="72" y="64" width="96" height="6" fill="#84b8dd"/>
+<circle cx="180" cy="67" r="4" fill="#f7e65c"/>
+<text x="72" y="152" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-1" fill="#ffffff">Pedro Carvalho</text>
+<text x="74" y="202" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="3" fill="#84b8dd">ANALISTA SOC JÚNIOR · BLUE TEAM</text>
+<text x="74" y="252" font-family="Inter, Arial, sans-serif" font-size="21" letter-spacing="1" fill="#c8e0e5">Splunk · Kibana · Sysmon · EDR · MITRE ATT&amp;CK · AWS</text>
+<rect x="0" y="334" width="1200" height="6" fill="url(#line)"/>
 </svg>
