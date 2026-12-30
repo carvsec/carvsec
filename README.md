@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://raw.githubusercontent.com/carvsec/carvsec/main/banner.svg?v=3" alt="Pedro Carvalho, Analista SOC Júnior Blue Team" width="100%">
+  <img src="banner.png" alt="Pedro Carvalho, SOC Analyst Blue Team" width="100%">
 </p>
 
 <br>
@@ -7,7 +7,7 @@
 <h1 align="center">Pedro Carvalho</h1>
 
 <p align="center">
-  $\color{#3d7ab5}{\textbf{Analista SOC Júnior · Blue Team · Santos SP}}$
+  $\color{#3d7ab5}{\textbf{SOC Analyst · Blue Team · Santos SP}}$
 </p>
 
 <p align="center">
